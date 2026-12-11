@@ -101,5 +101,6 @@ out/          완성 영상 (자동으로 생김)
 - 음성: [Supertonic](https://github.com/supertone-inc/supertonic) (내 컴퓨터에서 돌아가는 음성 합성). 모델의 사용 조건은 Supertonic 쪽 문서를 확인한다.
 - 글꼴: [Pretendard](https://github.com/orioncactus/pretendard) (인터넷에서 불러온다. 안 되면 컴퓨터의 기본 한글 글꼴로 그린다.)
 - 효과음, 배경음악, 캐릭터: 이 저장소의 코드가 직접 만든다. 남의 파일을 쓰지 않는다.
+- 이 저장소의 코드와 문서: [MIT 라이선스](LICENSE). 누구나 자유롭게 쓰고 고치고 나눌 수 있다.
 
 맥에서 만들고 확인했다. 윈도우와 리눅스는 아직 확인하지 못했다.
